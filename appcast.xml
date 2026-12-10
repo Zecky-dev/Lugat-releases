@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Lügat</title>
+    <item>
+      <title>Lügat 1.0.1</title>
+      <pubDate>Thu, 10 Dec 2026 17:48:40 -0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[İlk sürüm: Lügat]]></description>
+      <enclosure url="https://github.com/Zecky-dev/Lugat-releases/releases/download/v1.0.1/Lugat-1.0.1.zip" type="application/octet-stream" sparkle:edSignature="IizreJREp+asHjXVUyr4PeTADgPDtzk5K9EjGHyAI9GNvTwq1XzZTu3n5LG2Mo408lTLID+cfhPV0OdZzEscDA==" length="2955672"/>
+    </item>
+  </channel>
+</rss>
