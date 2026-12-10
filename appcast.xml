@@ -3,6 +3,15 @@
   <channel>
     <title>Lügat</title>
     <item>
+      <title>Lügat 1.0.3</title>
+      <pubDate>Thu, 10 Dec 2026 17:56:59 -0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Kenar çubuğunda Güncelleme, Yapay zekâ ve Tema bölümleri. Güncelleme penceresi Türkçe. Eş/Zıt anlamlı sorusunda yönerge büyütüldü.]]></description>
+      <enclosure url="https://github.com/Zecky-dev/Lugat-releases/releases/download/v1.0.3/Lugat-1.0.3.zip" type="application/octet-stream" sparkle:edSignature="PeVC6vuzI/hBIjSquurcMM7qLy26fWCc+y1B//TbzIaKxdyjgV/UxJ17F/EPr+khRsojZT59DAfoOfukEJz1Ag==" length="2965061"/>
+    </item>
+    <item>
       <title>Lügat 1.0.2</title>
       <pubDate>Thu, 10 Dec 2026 17:52:22 -0000</pubDate>
       <sparkle:version>3</sparkle:version>
