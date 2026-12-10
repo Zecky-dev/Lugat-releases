@@ -3,6 +3,15 @@
   <channel>
     <title>Lügat</title>
     <item>
+      <title>Lügat 1.0.8</title>
+      <pubDate>Thu, 10 Dec 2026 18:35:01 -0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Harf düzeltme: geri silme tuşu artık her durumda son harfi siliyor.]]></description>
+      <enclosure url="https://github.com/Zecky-dev/Lugat-releases/releases/download/v1.0.8/Lugat-1.0.8.zip" type="application/octet-stream" sparkle:edSignature="3OFVzpd4wgWFW9SWy7EvAA5WDdC/HM+ZdKZB5ryhZgHvp1nf2il0g4Lkr0c8J5WOHw5kynUoKWhiCm8qXu2/Dw==" length="3092717"/>
+    </item>
+    <item>
       <title>Lügat 1.0.7</title>
       <pubDate>Thu, 10 Dec 2026 18:25:42 -0000</pubDate>
       <sparkle:version>8</sparkle:version>
