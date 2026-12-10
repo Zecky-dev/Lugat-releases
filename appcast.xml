@@ -3,6 +3,15 @@
   <channel>
     <title>Lügat</title>
     <item>
+      <title>Lügat 1.0.7</title>
+      <pubDate>Thu, 10 Dec 2026 18:25:42 -0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Çalışma modları kategorilere ayrıldı: Kartlar, Test, Yazarak ve Bulmaca kartları.]]></description>
+      <enclosure url="https://github.com/Zecky-dev/Lugat-releases/releases/download/v1.0.7/Lugat-1.0.7.zip" type="application/octet-stream" sparkle:edSignature="dGEB26209JYWmIw/FoQHV5O8MWYp2cKBaXUhedwv5CR6MYTpkY53aAuE+fQkMMu9s8ot4Q1g/jc6B9WhKVdJDg==" length="3091105"/>
+    </item>
+    <item>
       <title>Lügat 1.0.6</title>
       <pubDate>Thu, 10 Dec 2026 18:19:08 -0000</pubDate>
       <sparkle:version>7</sparkle:version>
